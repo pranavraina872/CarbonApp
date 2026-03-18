@@ -13,6 +13,8 @@ public class EnergyUsage {
     private double wastage;
     private double carbonFootprints;
     private double predictedCarbon;
+    private double suggestedElectricity;
+    private double suggestedPetrol;
    @Id
    @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
